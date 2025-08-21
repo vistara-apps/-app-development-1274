@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: hsl(222 30% 10%);
+  color: hsl(0 0% 95%);
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-blue-600 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-slate-700 text-text-primary font-medium py-2 px-4 rounded-lg border border-slate-600 transition-colors duration-200;
+  }
+  
+  .btn-accent {
+    @apply bg-accent hover:bg-teal-400 text-black font-medium py-2 px-4 rounded-lg transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-surface rounded-lg p-lg shadow-card border border-slate-700;
+  }
+  
+  .input {
+    @apply bg-surface border border-slate-600 rounded-lg px-3 py-2 text-text-primary placeholder-text-secondary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary;
+  }
+  
+  .textarea {
+    @apply bg-surface border border-slate-600 rounded-lg px-3 py-2 text-text-primary placeholder-text-secondary focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary resize-none;
+  }
+}
